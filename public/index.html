@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BookNest — a personal reading list manager." />
+  <title>BookNest — Your Personal Reading List</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="/" class="nav-brand">
+        <span class="brand-mark">📖</span>
+        <span class="brand-name">BookNest</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/" data-nav="home">Home</a></li>
+        <li><a href="/library.html" data-nav="library">Library</a></li>
+        <li><a href="/add.html" data-nav="add">Add Book</a></li>
+        <li><a href="/about.html" data-nav="about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">Your reading, in one place</p>
+        <h1>Build your own little library.</h1>
+        <p class="hero-lead">
+          BookNest helps you keep track of the books you want to read, the ones
+          you're reading, and the ones you've finished — with ratings, notes,
+          and a quiet space to come back to.
+        </p>
+        <div class="hero-actions">
+          <a href="/library.html" class="btn btn-primary">Open My Library</a>
+          <a href="/add.html" class="btn btn-ghost">+ Add a Book</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Library statistics">
+      <div class="stat-card">
+        <div class="stat-value" data-stat="total">0</div>
+        <div class="stat-label">Total books</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" data-stat="completed">0</div>
+        <div class="stat-label">Completed</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" data-stat="reading">0</div>
+        <div class="stat-label">Currently reading</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" data-stat="want_to_read">0</div>
+        <div class="stat-label">Want to read</div>
+      </div>
+    </section>
+
+    <section class="features">
+      <h2>What you can do</h2>
+      <div class="feature-grid">
+        <article class="feature">
+          <h3>Catalogue your books</h3>
+          <p>Add titles, authors, genres, cover images, and personal notes — all stored locally.</p>
+        </article>
+        <article class="feature">
+          <h3>Track your progress</h3>
+          <p>Mark books as Want to Read, Reading, or Completed. Rate the ones you've finished.</p>
+        </article>
+        <article class="feature">
+          <h3>Find anything fast</h3>
+          <p>Search by title or author and filter by status — instantly, without reloading the page.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 BookNest · Built by Nergis Ravza Özkara · <a href="https://github.com/ravzaozkara/booknest" target="_blank" rel="noopener">GitHub</a></p>
+  </footer>
+
+  <script src="/js/nav.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "booknest",
+  "version": "1.0.0",
+  "description": "BookNest — a personal reading list manager built with Node.js, Express, and SQLite.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["books", "reading-list", "express", "sqlite", "internet-programming"],
+  "author": "Nergis Ravza Özkara",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^12.9.0",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About the BookNest project." />
+  <title>About — BookNest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="/" class="nav-brand">
+        <span class="brand-mark">📖</span>
+        <span class="brand-name">BookNest</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/" data-nav="home">Home</a></li>
+        <li><a href="/library.html" data-nav="library">Library</a></li>
+        <li><a href="/add.html" data-nav="add">Add Book</a></li>
+        <li><a href="/about.html" data-nav="about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page page-narrow">
+    <header class="page-header">
+      <h1>About BookNest</h1>
+      <p class="page-sub">A small full-stack web project for the Internet Programming course.</p>
+    </header>
+
+    <section class="card prose">
+      <h2>The project</h2>
+      <p>
+        BookNest is a personal reading list manager. It lets a reader collect the
+        books they care about — the ones they've read, the ones they're reading,
+        and the ones still on the shelf — in a calm, organised place.
+      </p>
+      <p>
+        It was built as the term project for the Internet Programming course at
+        Altınbaş University. The aim was to demonstrate every layer of a small
+        web application: semantic HTML, custom CSS, vanilla JavaScript, a
+        Node.js + Express REST API, and persistent storage in SQLite.
+      </p>
+
+      <h2>Student</h2>
+      <ul class="meta-list">
+        <li><strong>Name:</strong> Nergis Ravza Özkara</li>
+        <li><strong>Student Number:</strong> 220513419</li>
+        <li><strong>GitHub:</strong>
+          <a href="https://github.com/ravzaozkara" target="_blank" rel="noopener">@ravzaozkara</a>
+        </li>
+      </ul>
+
+      <h2>Course</h2>
+      <ul class="meta-list">
+        <li><strong>Course:</strong> Internet Programming</li>
+        <li><strong>Instructor:</strong> F. Kuzey Edes Huyal</li>
+        <li><strong>University:</strong> Altınbaş University, Software Engineering</li>
+        <li><strong>Submission date:</strong> 30 April 2026</li>
+      </ul>
+
+      <h2>Tech stack</h2>
+      <ul class="tech-list">
+        <li><strong>Frontend:</strong> HTML5, custom CSS3, vanilla JavaScript (no frameworks)</li>
+        <li><strong>Backend:</strong> Node.js, Express</li>
+        <li><strong>Database:</strong> SQLite via <code>better-sqlite3</code></li>
+        <li><strong>Dev tooling:</strong> nodemon</li>
+      </ul>
+
+      <h2>Repository</h2>
+      <p>
+        Source code is available on GitHub:
+        <a href="https://github.com/ravzaozkara/booknest" target="_blank" rel="noopener">github.com/ravzaozkara/booknest</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 BookNest · Built by Nergis Ravza Özkara · <a href="https://github.com/ravzaozkara/booknest" target="_blank" rel="noopener">GitHub</a></p>
+  </footer>
+
+  <script src="/js/nav.js"></script>
+</body>
+</html>
